@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ironclad Manual</title>
+<meta name="theme-color" content="#14120f">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+:root{--ink:#14120f;--paper:#f6f1e7;--orange:#e8622c;--line:#d9d1c2;--ink2:#4a443b}
+@media (prefers-color-scheme:dark){:root{--ink:#f2ede4;--paper:#14120f;--line:#3a352d;--ink2:#c9c1b3}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 system-ui,-apple-system,Roboto,sans-serif}
+header{position:sticky;top:0;background:#14120f;color:#f6f1e7;padding:12px 18px;display:flex;align-items:center;gap:10px;z-index:2}
+header img{width:30px;height:30px;border-radius:6px}
+header b{font-size:17px;letter-spacing:.02em}
+nav{display:flex;gap:8px;overflow-x:auto;padding:10px 18px;border-bottom:1px solid var(--line);position:sticky;top:54px;background:var(--paper);z-index:1}
+nav a{flex:none;font-size:14px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none}
+main{max-width:720px;margin:0 auto;padding:6px 18px 60px}
+h1{display:none}
+h2{font-size:23px;margin:34px 0 10px;padding-top:6px;border-top:3px solid var(--orange);scroll-margin-top:110px}
+strong{font-weight:700}
+ol,ul{padding-left:22px} li{margin:5px 0}
+blockquote{margin:14px 0;padding:12px 14px;border-left:4px solid var(--orange);background:rgba(232,98,44,.1);border-radius:6px}
+blockquote p{margin:0}
+.tw{overflow-x:auto;margin:12px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:rgba(127,127,127,.12)}
+td:first-child{font-family:ui-monospace,Menlo,monospace;font-size:14px;white-space:nowrap}
+</style>
+</head>
+<body>
+<header><img src="icon-192.png" alt=""><b>IRONCLAD MANUAL</b></header>
+<nav id="nav"></nav>
+<main>
+<h1 id="ironclad-manual">Ironclad Manual</h1>
+<h2 id="welcome">Welcome</h2>
+<p>Your Ironclad phone works like a normal smartphone, with extra
+protection built in. Spend 15 minutes on the first steps below before
+you put anything personal on it.</p>
+<p><strong>What comes set up on your phone</strong></p>
+<ul>
+<li><strong>Duress PIN:</strong> a second PIN that instantly wipes the
+phone if you are ever forced to unlock it.</li>
+<li><strong>Ironclad Wipe:</strong> wipe your phone by sending it a text
+message. Only the wipe command is switched on, and the app has only the
+SMS access it needs for that. You can turn on extra commands (ring,
+locate, lock) in Step 2.</li>
+<li><strong>Ironclad Vault:</strong> an encrypted notes app with no
+internet access.</li>
+<li><strong>Aurora Store:</strong> download apps from the Play Store
+without a Google account.</li>
+<li><strong>Auto reboot:</strong> the phone restarts itself after a set
+time locked, which fully re-encrypts your data.</li>
+<li><strong>Cable protection:</strong> the charging port blocks data
+connections while the phone is locked.</li>
+<li><strong>No built-in cloud:</strong> nothing is backed up or synced
+unless you choose to set it up.</li>
+</ul>
+<p>The phone was set up with a temporary PIN. You will replace it with
+your own in the next section, so nobody else, including us, knows your
+codes.</p>
+<h2 id="step-1-set-your-own-codes">Step 1: Set your own codes</h2>
+<p><strong>Your PIN</strong></p>
+<ol type="1">
+<li>Open Settings → Security &amp; privacy → Device unlock → Screen
+lock.</li>
+<li>Enter the temporary PIN you were given.</li>
+<li>Choose PIN and set a new one. Use at least 6 digits; avoid birthdays
+and repeated numbers.</li>
+</ol>
+<p>Extra screen lock options, like a shuffled number layout, are under
+the gear icon next to Screen lock. Most of the other customisable
+security features (auto reboot, USB-C port, turning Wi-Fi and Bluetooth
+off automatically) are in <strong>Settings → Security &amp; privacy →
+Exploit protection</strong>.</p>
+<p><strong>Your duress PIN</strong></p>
+<ol type="1">
+<li>Open Settings → Security &amp; privacy → Device unlock → Duress
+password.</li>
+<li>Set a duress PIN and a duress password. They must be different from
+your normal ones.</li>
+<li>Write them somewhere safe off the phone until you’ve memorised
+them.</li>
+</ol>
+<blockquote>
+<p>Entering the duress PIN on the lock screen <strong>permanently erases
+everything</strong> on the phone, including eSIMs, and shuts it down.
+There is no undo and no confirmation. Don’t test it on your phone once
+your data is on it.</p>
+</blockquote>
+<p><strong>Fingerprint (optional)</strong></p>
+<ol type="1">
+<li>Open Settings → Security &amp; privacy → Device unlock →
+Fingerprint.</li>
+<li>Add your fingerprint. For extra security, turn on the option to
+require your PIN as well as your fingerprint.</li>
+</ol>
+<p>Tip: if you’re ever worried someone may force you to use your
+fingerprint, hold the power button and tap <strong>Lockdown</strong>.
+The phone will then only unlock with your PIN.</p>
+<p><strong>Your SIM card</strong></p>
+<ol type="1">
+<li>Power off, insert your SIM, power on.</li>
+<li>Open Settings → Network &amp; internet → SIMs → your SIM, and turn
+<strong>Allow 2G</strong> off. This blocks fake phone masts used to
+intercept calls and texts.</li>
+</ol>
+<h2 id="step-2-set-up-ironclad-wipe">Step 2: Set up Ironclad Wipe</h2>
+<p>Ironclad Wipe lets you lock, locate or wipe your phone by sending it
+a text from <strong>any phone</strong>, such as a friend’s or a borrowed
+one. You don’t need a trusted contact: your two Ironclad passwords are
+the key.</p>
+<ol type="1">
+<li>Open <strong>Ironclad Wipe</strong>.</li>
+<li>Set an <strong>SMS password</strong>. This lets any phone send
+commands. Use a long word or phrase with no spaces (at least 10
+characters), as short ones can be guessed.</li>
+<li>Set a separate <strong>delete password</strong>: in Ironclad Wipe,
+go to <strong>Settings → General</strong>. The wipe command needs this
+as well, so nobody can wipe your phone with the SMS password alone.</li>
+<li>In the access settings, allow any extra commands you want (ring,
+locate, lock). Delete is already switched on.</li>
+<li>Allow any phone permissions those extra commands need (for example,
+location for locate), or they won’t work.</li>
+</ol>
+<p>Use different passwords from your unlock PIN and duress PIN.</p>
+<p><strong>Text commands from any phone</strong> (send to your Ironclad
+phone’s number, exactly as shown, with a space between each word)</p>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Text this</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>iron [SMS password] ring</td>
+<td>Phone rings loudly, even on silent</td>
+</tr>
+<tr class="even">
+<td>iron [SMS password] locate</td>
+<td>Phone texts back its location</td>
+</tr>
+<tr class="odd">
+<td>iron [SMS password] locate gps</td>
+<td>Phone turns on GPS and texts back an exact location</td>
+</tr>
+<tr class="even">
+<td>iron [SMS password] lock</td>
+<td>Phone locks immediately</td>
+</tr>
+<tr class="odd">
+<td>iron [SMS password] delete [delete password]</td>
+<td>Phone is permanently wiped</td>
+</tr>
+<tr class="even">
+<td>iron [SMS password] help</td>
+<td>Phone texts back the list of commands</td>
+</tr>
+</tbody>
+</table></div>
+<p>Example: if your SMS password is BlueHarbour72 and your delete
+password is Granite1990, the wipe command is <strong>iron BlueHarbour72
+delete Granite1990</strong>.</p>
+<p><strong>Full command list</strong></p>
+<p>Every command starts with <strong>iron [SMS password]</strong> (or
+just <strong>iron</strong> from a trusted number). Options in brackets
+are optional.</p>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Command</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>ring</td>
+<td>Rings for a short time, even on silent</td>
+</tr>
+<tr class="even">
+<td>ring long</td>
+<td>Rings until you stop it on the phone</td>
+</tr>
+<tr class="odd">
+<td>ring [seconds]</td>
+<td>Rings for that many seconds, e.g. ring 60</td>
+</tr>
+<tr class="even">
+<td>locate</td>
+<td>Texts back the phone’s location</td>
+</tr>
+<tr class="odd">
+<td>locate gps</td>
+<td>Location from GPS (most accurate)</td>
+</tr>
+<tr class="even">
+<td>locate cell</td>
+<td>Rough location from phone masts (works indoors)</td>
+</tr>
+<tr class="odd">
+<td>locate last</td>
+<td>Last location the phone recorded</td>
+</tr>
+<tr class="even">
+<td>lock</td>
+<td>Locks the phone</td>
+</tr>
+<tr class="odd">
+<td>lock [message]</td>
+<td>Locks the phone and shows your message, e.g. lock Reward if found
+call 07…</td>
+</tr>
+<tr class="even">
+<td>gps on / gps off</td>
+<td>Turns location on or off</td>
+</tr>
+<tr class="odd">
+<td>bluetooth on / bluetooth off</td>
+<td>Turns Bluetooth on or off</td>
+</tr>
+<tr class="even">
+<td>flash</td>
+<td>Flashes the torch so you can spot the phone</td>
+</tr>
+<tr class="odd">
+<td>nodisturb on / nodisturb off</td>
+<td>Turns Do Not Disturb on or off</td>
+</tr>
+<tr class="even">
+<td>ringermode normal / vibrate / silent</td>
+<td>Changes the sound mode</td>
+</tr>
+<tr class="odd">
+<td>stats</td>
+<td>Texts back battery level and network info</td>
+</tr>
+<tr class="even">
+<td>delete [delete password]</td>
+<td>Permanently wipes the phone</td>
+</tr>
+<tr class="odd">
+<td>help</td>
+<td>Texts back the list of commands</td>
+</tr>
+</tbody>
+</table></div>
+<p>Each command only works if you’ve allowed it in Ironclad Wipe’s
+access settings and given the app the permission it needs.</p>
+<p>Memorise your Ironclad phone number and both passwords, as you may
+need to text it from someone else’s phone. Send <strong>iron [SMS
+password] ring</strong> once as a test.</p>
+<p><strong>Optional: trusted numbers</strong></p>
+<p>You can also add one or two trusted numbers in Ironclad Wipe, such as
+a partner or your second phone. Texts from those numbers don’t need the
+SMS password, so the commands are shorter: <strong>iron ring</strong>,
+<strong>iron locate</strong>, <strong>iron lock</strong>. The wipe still
+needs the delete password: <strong>iron delete [delete
+password]</strong>.</p>
+<h2 id="step-3-vault-and-apps">Step 3: Vault and apps</h2>
+<p><strong>Ironclad Vault</strong></p>
+<p>Use Vault for anything sensitive: passwords, recovery phrases,
+private notes. It has no internet access, so nothing in it can leave the
+phone. Set a Vault password the first time you open it. If you forget
+it, the notes can’t be recovered.</p>
+<p><strong>Getting apps without a Google account</strong></p>
+<p>You don’t need any account to install apps.</p>
+<ul>
+<li><strong>Aurora Store:</strong> gives you apps from the Play Store
+(WhatsApp, Telegram, banking apps, games) with an anonymous login. Open
+it, choose <strong>Anonymous</strong>, search, install. It also handles
+updates.</li>
+<li><strong>Accrescent:</strong> a privacy-focused store with fewer,
+trusted apps. Check here first.</li>
+<li><strong>App Store</strong> (built in): system apps and optional
+Google Play support.</li>
+</ul>
+<p>Some apps (most banking apps, some games, reliable WhatsApp
+notifications) need <strong>sandboxed Google Play</strong>. It’s already
+installed on your phone, and runs like a normal app with no special
+access to your phone. Signing in to Google is still optional.</p>
+<p>If an app’s notifications still don’t come through properly
+(WhatsApp, for example), delete the app and install it again from the
+<strong>Google Play Store</strong> instead of Aurora Store. That usually
+fixes it.</p>
+<p><strong>When you install an app</strong></p>
+<ul>
+<li>Only allow the permissions it actually needs. Settings → Apps →
+(app) → Permissions.</li>
+<li>Turn <strong>Network</strong> off for apps that don’t need the
+internet (calculator, offline games, notes).</li>
+<li>When an app asks for your files or contacts, choose <strong>Storage
+Scopes</strong> or <strong>Contact Scopes</strong> to share only what
+you pick.</li>
+</ul>
+<p><strong>If you need a Google account (the private way)</strong></p>
+<p>Try Aurora Store first; most people never need an account. If an app
+genuinely needs one (paid apps, some games), set up a fresh account that
+isn’t linked to you:</p>
+<ol type="1">
+<li><strong>Get a spare pay-as-you-go SIM</strong> just for this. Use it
+in a different phone if you can, not your Ironclad phone.</li>
+<li><strong>Create the account</strong> in the browser at
+accounts.google.com. Use a new name and don’t add a recovery email
+linked to you.</li>
+<li><strong>Verify with the spare SIM’s number</strong> when Google
+asks.</li>
+<li><strong>Remove the number</strong> afterwards: Google Account →
+Personal info → Phone, then delete it. (Skip this step if you plan to
+keep the SIM for recovery, below.)</li>
+<li><strong>Keep or dispose of the spare SIM.</strong> Keeping it
+somewhere safe, away from your phone, means you can get back into the
+account if Google ever asks for a security check. Keep it topped up now
+and then, as unused pay-as-you-go numbers can be cancelled. If you’d
+rather leave no link at all, cut it up. Use your normal SIM in your
+Ironclad phone either way.</li>
+<li>On your Ironclad phone, open the <strong>Google Play Store</strong>
+(already installed), sign in to the new account and download your
+apps.</li>
+<li><strong>Remove the account</strong>: Settings → Passwords &amp;
+accounts → the Google account → Remove account. Your apps keep
+working.</li>
+<li><strong>Update those apps through Aurora Store</strong> (anonymous)
+from now on.</li>
+</ol>
+<p>Things to know:</p>
+<ul>
+<li>Save the account’s password in Ironclad Vault. If you disposed of
+the SIM, Google may not let you back in if it asks for a security check,
+so treat the account as disposable.</li>
+<li>If you need to stay signed in (paid apps or subscriptions), keep
+<strong>the Google account and the apps that need it</strong> in a
+separate user profile only, not your main one. That way your main
+profile, with your contacts, messages and photos, never has a Google
+account signed in. Add one in Settings → System → Users → Add user. Each
+profile has its own apps, so install Google Play from the built-in App
+Store inside that profile, then sign in there.</li>
+</ul>
+<h2 id="everyday-habits-and-emergencies">Everyday habits and
+emergencies</h2>
+<p><strong>Good habits</strong></p>
+<ul>
+<li>Keep the phone updated. Updates install in the background; restart
+when asked.</li>
+<li>Lock the phone whenever you put it down.</li>
+<li>Use Signal (or Molly) for private messages and calls.</li>
+<li>For crypto wallets: keep recovery phrases on paper or in Ironclad
+Vault, never in screenshots, photos or messages.</li>
+<li>Don’t plug the phone into unknown computers or public charging
+points that ask to transfer data.</li>
+</ul>
+<p><strong>Choosing your auto-reboot time</strong></p>
+<p>Settings → Security &amp; privacy → Exploit protection → Auto reboot.
+A shorter time is more secure, but you’ll need to enter your PIN more
+often. Between 4 and 12 hours suits most people.</p>
+<p><strong>If your phone is lost or stolen</strong></p>
+<ol type="1">
+<li>From any phone, text <strong>iron [SMS password] lock</strong>, then
+<strong>iron [SMS password] locate gps</strong>.</li>
+<li>If you can’t get it back, text <strong>iron [SMS password] delete
+[delete password]</strong>.</li>
+<li>Contact your network to block the SIM.</li>
+<li>Contact us for a replacement or setup help.</li>
+</ol>
+<p>These texts only work if you’ve allowed each command in Ironclad Wipe
+(and given it any permission it needs). The wipe is switched on already;
+lock and locate only work once you’ve turned them on in Step 2.</p>
+<p><strong>If you’re forced to unlock it</strong></p>
+<p>Enter your <strong>duress PIN</strong>. The phone wipes and shuts
+down within seconds.</p>
+<h2 id="updates-troubleshooting-and-support">Updates, troubleshooting
+and support</h2>
+<p><strong>Updates</strong></p>
+<ul>
+<li>System updates: Settings → System → System update. They download
+automatically; restart to finish.</li>
+<li>Ironclad Wipe and Vault: update through <strong>Obtainium</strong>
+(open it and tap Update all).</li>
+<li>Other apps: update through Aurora Store, Accrescent or the App
+Store.</li>
+</ul>
+<p><strong>Common questions</strong></p>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Problem</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Phone asks for my PIN after restarting, even with fingerprint</td>
+<td>Normal: after every restart, the PIN is required first.</td>
+</tr>
+<tr class="even">
+<td>An app won’t open or crashes</td>
+<td>Check its permissions; some apps need sandboxed Google Play
+installed.</td>
+</tr>
+<tr class="odd">
+<td>My banking app won’t run</td>
+<td>A few banks block hardened phones. Try installing sandboxed Google
+Play; if it still refuses, use the bank’s website.</td>
+</tr>
+<tr class="even">
+<td>WhatsApp messages arrive late</td>
+<td>Install sandboxed Google Play for instant notifications, or keep
+WhatsApp open in the background.</td>
+</tr>
+<tr class="odd">
+<td>Phone won’t charge from a laptop</td>
+<td>Normal: the port is set to charging-only. Use a wall plug, or change
+Settings → Security &amp; privacy → Exploit protection → USB-C
+port.</td>
+</tr>
+<tr class="even">
+<td>Ironclad Wipe doesn’t respond</td>
+<td>Check the command and passwords are spelt exactly right (they are
+case-sensitive), each word has a space between, and the phone has
+signal.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Support</strong></p>
+<p>We offer free help with setup and moving your data from your old
+phone.</p>
+<ul>
+<li>Telegram: <span class="citation"
+data-cites="ironcladmobiles">@ironcladmobiles</span></li>
+<li>Instagram: ironcladmobiles</li>
+</ul>
+<p>We will never ask for your PIN, duress PIN or wipe PIN.</p>
+<h2 id="disclaimer">Disclaimer</h2>
+<p>Ironclad phones run GrapheneOS, an open-source operating system. Its
+code is public, so anyone can check exactly what it does. Ironclad Wipe
+and Ironclad Vault are built on open-source software too. We’ve
+researched GrapheneOS and our apps carefully, and we encourage you to do
+your own research as well, so you understand how your phone protects you
+and where its limits are.</p>
+<p>Ironclad Mobiles is an independent business. We’re not affiliated
+with or endorsed by GrapheneOS or Google. No phone can promise perfect
+security: how well these features protect you depends on how you set
+them up and use them.</p>
+<p>As far as the law allows, Ironclad Mobiles isn’t responsible for any
+loss of data, loss of access, damage or costs from using or misusing the
+phone, its features or its apps. That includes a wipe triggered by your
+duress PIN or a text command, forgotten PINs or passwords, and updates
+from GrapheneOS or other software makers. Keep anything important backed
+up somewhere safe.</p>
+<p>Ironclad phones are for lawful personal and business use only. This
+disclaimer doesn’t affect your statutory rights.</p>
+
+</main>
+<script>
+var n=document.getElementById('nav');
+document.querySelectorAll('h2').forEach(function(h){var a=document.createElement('a');a.href='#'+h.id;a.textContent=h.textContent.replace(/^Step \d: /,'');n.appendChild(a);});
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(function(){});}
+</script>
+</body>
+</html>
